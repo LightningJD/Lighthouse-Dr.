@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T14:45:10.888Z",
+  "generatedAt": "2026-12-22T00:17:07.509Z",
   "sourceLastUpdated": "2026-06-18T06:14:00-07:00",
   "marketAnalysis": {
     "segment": "Tesla Model 3 Las Vegas",
     "sampleMonth": "May 2026",
     "sampleSize": 10,
     "caveat": "Uses latest market snapshot median: $65 from 5 verified entries.",
-    "eventMultiplier": 1,
+    "eventMultiplier": 1.5,
     "current": {
       "weekday": 55,
       "weekend": 56,
@@ -24,18 +24,19 @@
       "weekendGapPercent": 14
     },
     "recommendations": {
-      "suggestedWeekday": 50,
-      "suggestedWeekend": 61,
+      "suggestedWeekday": 63,
+      "suggestedWeekend": 84,
       "summary": [
         "Market snapshot active: 5 entries, median current price $65, age 0h.",
+        "Upcoming demand event detected. Pricing multiplier applied: 1.5x.",
         "Weekday listing price is close to market.",
-        "Weekend listing price is about 13% below market; test $61.",
-        "Recommended test range: $50 weekdays and $61 weekends."
+        "Weekend listing price is about 13% below market; test $84.",
+        "Recommended test range: $63 weekdays and $84 weekends."
       ]
     },
     "snapshot": {
       "status": "ok",
-      "generatedAt": "2026-12-21T14:45:10.681Z",
+      "generatedAt": "2026-12-22T00:17:07.291Z",
       "ageHours": 0,
       "segmentId": "tesla_model_3_las_vegas",
       "segmentLabel": "Tesla Model 3 Las Vegas",
@@ -45,8 +46,8 @@
       "collector": {
         "mode": "semi_automated_public_research_import",
         "status": "ok",
-        "startedAt": "2026-12-21T14:45:10.680Z",
-        "finishedAt": "2026-12-21T14:45:10.681Z",
+        "startedAt": "2026-12-22T00:17:07.291Z",
+        "finishedAt": "2026-12-22T00:17:07.291Z",
         "durationSeconds": 0,
         "totalListings": 5,
         "successfulListings": 5,
@@ -135,7 +136,7 @@
           "family"
         ],
         "notes": "High travel window. Price in stages and avoid last-minute underpricing.",
-        "daysUntil": -1
+        "daysUntil": -2
       },
       {
         "id": "ces-2027",
@@ -150,7 +151,7 @@
           "truck"
         ],
         "notes": "Major convention. EVs and premium vehicles may command stronger rates.",
-        "daysUntil": 15
+        "daysUntil": 14
       }
     ],
     "highestDemandEvent": {
@@ -166,19 +167,24 @@
         "truck"
       ],
       "notes": "Major convention. EVs and premium vehicles may command stronger rates.",
-      "daysUntil": 15
+      "daysUntil": 14
     }
   },
   "actionPlan": [
     {
       "priority": "high",
-      "action": "Raise/test weekend Tesla Model 3 price to $61 for the next 2 weekends.",
+      "action": "Raise/test weekend Tesla Model 3 price to $84 for the next 2 weekends.",
       "reason": "Current weekend price $56 vs market median $64."
+    },
+    {
+      "priority": "medium",
+      "action": "Test weekday Tesla Model 3 price at $63.",
+      "reason": "Current weekday price $55 vs market median $53."
     },
     {
       "priority": "high",
       "action": "Prepare event pricing for CES.",
-      "reason": "CES starts in 15 day(s), demand score 10/10, suggested multiplier 1.5x."
+      "reason": "CES starts in 14 day(s), demand score 10/10, suggested multiplier 1.5x."
     },
     {
       "priority": "high",
@@ -190,26 +196,34 @@
     {
       "id": "alert-1",
       "priority": "high",
-      "title": "Raise/test weekend Tesla Model 3 price to $61 for the next 2 weekends.",
+      "title": "Raise/test weekend Tesla Model 3 price to $84 for the next 2 weekends.",
       "body": "Current weekend price $56 vs market median $64.",
       "status": "open",
-      "generatedAt": "2026-12-21T14:45:10.888Z"
+      "generatedAt": "2026-12-22T00:17:07.509Z"
     },
     {
       "id": "alert-2",
-      "priority": "high",
-      "title": "Prepare event pricing for CES.",
-      "body": "CES starts in 15 day(s), demand score 10/10, suggested multiplier 1.5x.",
+      "priority": "medium",
+      "title": "Test weekday Tesla Model 3 price at $63.",
+      "body": "Current weekday price $55 vs market median $53.",
       "status": "open",
-      "generatedAt": "2026-12-21T14:45:10.888Z"
+      "generatedAt": "2026-12-22T00:17:07.509Z"
     },
     {
       "id": "alert-3",
       "priority": "high",
+      "title": "Prepare event pricing for CES.",
+      "body": "CES starts in 14 day(s), demand score 10/10, suggested multiplier 1.5x.",
+      "status": "open",
+      "generatedAt": "2026-12-22T00:17:07.509Z"
+    },
+    {
+      "id": "alert-4",
+      "priority": "high",
       "title": "Finish 2022 Hyundai Santa Fe listing.",
       "body": "Needs photos & listing completion",
       "status": "open",
-      "generatedAt": "2026-12-21T14:45:10.888Z"
+      "generatedAt": "2026-12-22T00:17:07.509Z"
     }
   ],
   "dashboardStatus": {
@@ -229,7 +243,7 @@
   ],
   "marketSnapshot": {
     "status": "ok",
-    "generatedAt": "2026-12-21T14:45:10.681Z",
+    "generatedAt": "2026-12-22T00:17:07.291Z",
     "ageHours": 0,
     "segmentId": "tesla_model_3_las_vegas",
     "segmentLabel": "Tesla Model 3 Las Vegas",
@@ -239,8 +253,8 @@
     "collector": {
       "mode": "semi_automated_public_research_import",
       "status": "ok",
-      "startedAt": "2026-12-21T14:45:10.680Z",
-      "finishedAt": "2026-12-21T14:45:10.681Z",
+      "startedAt": "2026-12-22T00:17:07.291Z",
+      "finishedAt": "2026-12-22T00:17:07.291Z",
       "durationSeconds": 0,
       "totalListings": 5,
       "successfulListings": 5,
